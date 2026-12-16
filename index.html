@@ -3,10 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Monkey Math Climb: a jungle maths game for kids 5 to 8</title>
-  <meta name="description" content="Help a little monkey climb jungle stairs by solving sums, and stay ahead of the snake. A maths game for children aged 5 to 8.">
+  <title>Monkey Math Climb: Math Game for Kids Ages 5 to 8</title>
+  <meta name="description" content="Solve sums to climb the stairs and stay ahead of the snake! A math game for kids 5 to 8: addition, subtraction and doubles in 60 levels across five worlds.">
+  <link rel="canonical" href="https://omebo17.github.io/">
+  <meta name="theme-color" content="#013915">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Monkey Math Climb">
+  <meta property="og:title" content="Monkey Math Climb: Math Game for Kids Ages 5 to 8">
+  <meta property="og:description" content="Solve sums to climb the stairs and stay ahead of the snake! A math game for kids 5 to 8: addition, subtraction and doubles in 60 levels across five worlds.">
+  <meta property="og:url" content="https://omebo17.github.io/">
+  <meta property="og:image" content="https://omebo17.github.io/img/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Monkey Math Climb icon and title beside the monkey on sunny jungle stairs, with the snake close behind.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Monkey Math Climb: Math Game for Kids Ages 5 to 8">
+  <meta name="twitter:description" content="Solve sums to climb the stairs and stay ahead of the snake! A math game for kids 5 to 8: addition, subtraction and doubles in 60 levels across five worlds.">
+  <meta name="twitter:image" content="https://omebo17.github.io/img/og.jpg">
+  <meta name="twitter:image:alt" content="The Monkey Math Climb icon and title beside the monkey on sunny jungle stairs, with the snake close behind.">
   <link rel="icon" href="img/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://omebo17.github.io/#website",
+        "name": "Monkey Math Climb",
+        "url": "https://omebo17.github.io/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": ["VideoGame", "MobileApplication"],
+        "@id": "https://omebo17.github.io/#game",
+        "name": "Monkey Math Climb",
+        "description": "A math game for kids ages 5 to 8. Each right answer makes the monkey jump up a stair, while a snake creeps up behind. Addition, subtraction and doubles in 60 levels across five worlds (the Jungle, Egypt, Antarctica, China and Mars), plus an Endless climb. Players aged 8 and up also get times tables, division and parentheses.",
+        "url": "https://omebo17.github.io/",
+        "image": "https://omebo17.github.io/img/og.jpg",
+        "screenshot": [
+          "https://omebo17.github.io/img/monkey-math-climb-jungle-stairs.jpg",
+          "https://omebo17.github.io/img/monkey-math-climb-egypt-lotus-bridge.jpg",
+          "https://omebo17.github.io/img/monkey-math-climb-antarctica-ice-cave.jpg",
+          "https://omebo17.github.io/img/monkey-math-climb-china-stair-bridge.jpg",
+          "https://omebo17.github.io/img/monkey-math-climb-mars-canyon.jpg"
+        ],
+        "applicationCategory": "GameApplication",
+        "genre": ["Educational", "Math"],
+        "gamePlatform": "Android",
+        "operatingSystem": "Android",
+        "playMode": "https://schema.org/SinglePlayer",
+        "inLanguage": "en",
+        "typicalAgeRange": "5-8",
+        "audience": {
+          "@type": "PeopleAudience",
+          "suggestedMinAge": 5,
+          "suggestedMaxAge": 8
+        },
+        "educationalUse": "Practice",
+        "teaches": ["Addition", "Subtraction", "Doubles", "Missing numbers", "Two-digit addition and subtraction"]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="top">
@@ -25,13 +86,13 @@
       <div class="wrap">
         <div>
           <h1>Monkey Math Climb</h1>
-          <p class="lead">Solve a sum, climb a stair! Help a brave little monkey race up the jungle stairs and stay one step ahead of a sneaky snake. A maths game for children aged 5 to 8.</p>
+          <p class="lead">Solve a sum, climb a stair! Help a brave little monkey race up the stairs of five worlds, from the jungle to Mars, and stay one step ahead of a sneaky snake. A math game for kids ages 5 to 8.</p>
           <div class="actions">
             <span class="pill">Coming soon on Android</span>
             <a class="btn" href="#parents">For grown-ups</a>
           </div>
         </div>
-        <div class="phone"><img src="img/shot_jungle.jpg" alt="The monkey stands on sunny jungle stairs with the snake two steps behind; below, the sum 4 + 1 and four answer buttons."></div>
+        <div class="phone"><img src="img/monkey-math-climb-jungle-stairs.jpg" width="540" height="1170" alt="Level 9 in the jungle: the monkey stands on sunny sandstone stairs with the snake close behind; below, the sum 6 + 10 and four big answer buttons."></div>
       </div>
     </section>
 
@@ -43,7 +104,7 @@
           <div class="card">
             <div class="step-num">1</div>
             <h3>Solve the sum</h3>
-            <p>Tap one of four big answer buttons. Younger players get more time to think.</p>
+            <p>Tap one of four big answer buttons. Younger players get more time to think, and bigger numbers bring more time too.</p>
           </div>
           <div class="card">
             <div class="step-num">2</div>
@@ -59,38 +120,60 @@
       </div>
     </section>
 
-    <section class="alt">
+    <section class="alt" id="worlds">
       <div class="wrap split">
-        <div class="phone"><img src="img/shot_egypt.jpg" alt="The monkey climbs stone stairs in a torch-lit Egyptian tomb, with the sum 1 + 8 below."></div>
+        <div class="phone"><img src="img/monkey-math-climb-egypt-lotus-bridge.jpg" width="540" height="1170" loading="lazy" alt="Egypt: the monkey climbs a golden bridge carved with lotuses, over blue water with waterfalls and temples behind; below, the question 7 + ? = 8 and four answers."></div>
         <div>
-          <h2>Three worlds to explore</h2>
+          <h2>Five worlds, 60 levels</h2>
           <ul class="worlds">
             <li><b>The Jungle</b>: sunny stairs, swaying leaves and the first 12 levels.</li>
-            <li><b>Ancient Egypt</b>: tombs, oases, pyramids and temples.</li>
-            <li><b>China</b>: the Great Wall, misty peaks, a palace and a water town.</li>
-            <li><b>Endless</b>: how high can you climb? The jungle speeds up as you go.</li>
+            <li><b>Egypt</b>: a hall of pillars, then a bridge of lotuses, with sand drifting on the air.</li>
+            <li><b>Antarctica</b>: orange steps on a steel bridge over a lake in an ice cave, with icicles and penguins.</li>
+            <li><b>China</b>: a cream stair bridge over a lotus pond, with blossom petals falling.</li>
+            <li><b>Mars</b>: turquoise stone stairs in a red canyon, with a rover and a rocket.</li>
+            <li><b>Endless</b>: how high can you climb? The jungle speeds up and the numbers grow as you go.</li>
           </ul>
-          <h3>What it practises</h3>
-          <ul class="chips">
-            <li>Add to 5</li><li>Add to 10</li><li>Add to 20</li>
-            <li>Take away to 5</li><li>Take away to 10</li><li>Take away to 20</li>
-            <li>Doubles</li><li>Mixed sums</li>
-          </ul>
+          <p>Every world has 12 levels, and each level opens when the one before it is won. A short cartoon film starts the story and every new world.</p>
         </div>
+      </div>
+      <div class="wrap gallery">
+        <figure>
+          <div class="phone"><img src="img/monkey-math-climb-antarctica-ice-cave.jpg" width="540" height="1170" loading="lazy" alt="Antarctica: orange steps on a steel bridge over a lake in an ice cave, with icicles and a penguin; below, the question 44 − 5 and four answers."></div>
+          <figcaption>Antarctica</figcaption>
+        </figure>
+        <figure>
+          <div class="phone"><img src="img/monkey-math-climb-china-stair-bridge.jpg" width="540" height="1170" loading="lazy" alt="China: cream steps on a red bridge over a lotus pond, with lanterns, blossom and a waterfall; below, the question 97 − 15 and four answers."></div>
+          <figcaption>China</figcaption>
+        </figure>
+        <figure>
+          <div class="phone"><img src="img/monkey-math-climb-mars-canyon.jpg" width="540" height="1170" loading="lazy" alt="Mars: turquoise stone stairs in a red canyon, with a rover on the cliff and glowing crystals; below, the question 33 − 21 and four answers."></div>
+          <figcaption>Mars</figcaption>
+        </figure>
+      </div>
+      <div class="wrap">
+        <p class="note muted">These screens show the questions a 7 year old gets. Older players get bigger numbers.</p>
+        <h3>What it practices</h3>
+        <p>The age chosen on the first screen sets where the numbers start, and each world is a little harder than the one before.</p>
+        <ul class="chips">
+          <li>Add to 5</li><li>Add to 10</li><li>Add to 20</li>
+          <li>Take away to 20</li><li>Crossing ten</li><li>Doubles</li>
+          <li>Missing numbers</li><li>Two-digit sums to 100</li>
+        </ul>
+        <p class="more">From age 8: times tables, division, parentheses and numbers to 1000. Under 8, the times levels ask doubles instead. And for grown-ups there is a Professor challenge: powers, roots and logs.</p>
       </div>
     </section>
 
     <section id="parents">
       <div class="wrap">
         <h2>For grown-ups</h2>
-        <p class="intro">We made Monkey Math Climb to be a calm, safe place for young children to practise maths.</p>
+        <p class="intro">We made Monkey Math Climb to be a calm, safe place for young children to practice math.</p>
         <ul class="checks">
           <li><b>No chat, no accounts, no sign-in.</b> Children never talk to strangers or type in their name.</li>
           <li><b>Progress stays on the device.</b> Stars and levels are saved on the phone, not on our servers.</li>
-          <li><b>Ads only between games.</b> A short video after some Endless runs, or one your child chooses to watch for an extra heart. Never when the game opens or in the middle of a climb.</li>
-          <li><b>Child-safe ad settings.</b> Ads for children are never personalised, and come only from networks approved for children's apps.</li>
-          <li><b>Purchases behind a grown-ups' lock.</b> The Jungle Club (no ads and unlimited hearts) and the age setting can only be opened by an adult.</li>
-          <li><b>Gentle on young eyes.</b> Soft colours, calm motion and no alarm-red mistakes: a wrong answer simply shows the right one.</li>
+          <li><b>Ads only between games.</b> A short ad after some Endless runs, or one your child chooses to watch to get back a heart (hearts also come back by themselves, one every two hours). Never when the game opens or in the middle of a climb.</li>
+          <li><b>Child-safe ad settings.</b> For every player, ads come only from networks certified for children's apps, and ads for children are never personalized.</li>
+          <li><b>Purchases behind a grown-ups' check.</b> The Jungle Club (no ads and unlimited hearts) and the age setting sit behind a question for grown-ups.</li>
+          <li><b>Gentle on young eyes.</b> Soft colors, calm motion and no alarm-red mistakes: a wrong answer simply shows the right one.</li>
         </ul>
         <p style="margin-top:28px">Read exactly what is and isn't collected in our <a href="privacy.html">privacy policy</a>.</p>
       </div>
