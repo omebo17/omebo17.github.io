@@ -1,7 +1,6 @@
 # app-ads.txt for Monkey Math Climb (developer website: omebo17.github.io)
 # Kidoz, the game's only ad network, from https://kidoz.net/app-ads.txt (copied 2026-12-16)
-# The DIRECT line needs the Kidoz publisher ID (Kidoz publisher dashboard); add it with the ID once the account exists:
-# kidoz.net, <publisher ID>, DIRECT, a109366414b7335e
+kidoz.net, 16009, DIRECT, a109366414b7335e
 inventorypartnerdomain=kidoz.net
 kidoz.net, 14260, RESELLER, a109366414b7335e
 kidoz.net, 15127, RESELLER, a109366414b7335e
